@@ -1,0 +1,17 @@
+{
+  "name": "Sunaar Bulk Payslip Automation",
+  "version": "1.0.0",
+  "built_on": "2026-07-22",
+  "platform": "Windows 10/11",
+  "input": "Bulk Excel workbook (.xlsx/.xlsm)",
+  "outputs": [
+    "Editable Excel payslip (.xlsx) per row",
+    "PDF payslip (.pdf) per row",
+    "ZIP archive and generation manifest"
+  ],
+  "privacy": "Local processing only",
+  "pdf_backends": [
+    "Microsoft Excel export (preferred)",
+    "Built-in ReportLab renderer (fallback)"
+  ]
+}

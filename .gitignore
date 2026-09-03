@@ -1,0 +1,47 @@
+# Python environments and caches
+.venv/
+venv/
+**/__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Environment files and credentials (examples remain versioned)
+.env
+.env.*
+**/.env
+**/.env.*
+!.env.example
+!**/.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+**/*credentials*
+**/*secret*
+**/*token*
+
+# Company/customer configuration and generated payroll output
+config/*.json
+!config/*.example.json
+!config/*.template.json
+sample_output/
+outputs/
+output/
+*.xlsx
+*.xls
+*.pdf
+
+# Temporary and QA artifacts
+tmp/
+temp/
+work/
+coverage/
+htmlcov/
+test-results/
+reports/
+*.log
+*.pid
+.DS_Store
+Thumbs.db
